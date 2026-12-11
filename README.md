@@ -46,3 +46,15 @@ Official website for **Navoiy shahar 1-sonli IMI** built with **React 19**, **Ty
    ```bash
    npm run build
    ```
+
+## 🚀 Deployment (navoiy1imi.uz on ahost.uz)
+
+Deploys need no stored passwords:
+
+1. Every push to `main` runs `.github/workflows/deploy.yml`. It builds the site and force-pushes the contents of `dist/` to the **`deploy`** branch.
+2. On the server (cPanel account `navoiyi2`, `uz03.ahost.uz`), **cPanel → Git Version Control** holds a clone of the `deploy` branch at `~/repositories/nsimi-deploy`.
+3. A **cPanel cron job** runs every 15 minutes. When `deploy` has a new commit, it updates the clone and copies the build into `~/public_html`.
+
+So a push to `main` is live within about 15 minutes. To publish right away: cPanel → Git Version Control → Manage → Pull or Deploy → **Update from Remote**, then **Deploy HEAD Commit**.
+
+`~/public_html/.htaccess` is managed on the server, not by deploys: it holds cPanel's PHP settings plus the SPA routing rules from `public/.htaccess`.
