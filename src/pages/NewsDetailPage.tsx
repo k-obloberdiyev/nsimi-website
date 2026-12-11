@@ -31,9 +31,9 @@ export const NewsDetailPage: React.FC = () => {
 
   useEffect(() => {
     if (article) {
-      document.title = `${article.title} – Navoiy shahar 1-son ixtisoslashtirilgan maktab-internati`;
+      document.title = `${article.title} – Navoiy şahar 1-son ixtisoslaştirilgan maktab-internati`;
     } else {
-      document.title = 'Yangilik topilmadi – Navoiy shahar 1-son ixtisoslashtirilgan maktab-internati';
+      document.title = 'Yangilik topilmadi – Navoiy şahar 1-son ixtisoslaştirilgan maktab-internati';
     }
     window.scrollTo(0, 0);
   }, [article, slug]);
@@ -42,9 +42,9 @@ export const NewsDetailPage: React.FC = () => {
     return (
       <div className="py-20 site-container text-center">
         <h1 className="text-3xl font-bold text-[#0a0001] mb-4">Yangilik topilmadi</h1>
-        <p className="text-gray-600 mb-8">Siz qidirayotgan sahifa mavjud emas yoki ko'chirilgan.</p>
+        <p className="text-gray-600 mb-8">Siz qidirayotgan sahifa mavjud emas yoki köçirilgan.</p>
         <Button to="/yangiliklar" variant="primary">
-          Barcha yangiliklar
+          Barça yangiliklar
         </Button>
       </div>
     );
@@ -56,7 +56,7 @@ export const NewsDetailPage: React.FC = () => {
       setToast({
         id: Date.now().toString(),
         type: 'error',
-        message: 'Iltimos, barcha majburiy maydonlarni to\'ldiring.',
+        message: 'Iltimos, barça majburiy maydonlarni töldiring.',
       });
       return;
     }
@@ -91,7 +91,7 @@ export const NewsDetailPage: React.FC = () => {
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#fb2056] hover:text-[#e01648] transition-colors"
           >
             <ArrowLeft className="w-4 h-4" />
-            <span>Yangiliklarga qaytish</span>
+            <span>Yangiliklarga qaytiş</span>
           </Link>
         </div>
 
@@ -123,7 +123,7 @@ export const NewsDetailPage: React.FC = () => {
                 />
                 <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                   <span className="bg-white/90 text-[#222222] text-xs font-semibold px-3 py-1 rounded-full shadow">
-                    Kattalashtirish
+                    Kattalaştiriş
                   </span>
                 </div>
               </div>
@@ -192,7 +192,7 @@ export const NewsDetailPage: React.FC = () => {
             Leave a Reply
           </h3>
           <p className="text-sm text-gray-500 mb-6">
-            Elektron pochta manzilingiz chop etilmaydi. Majburiy maydonlar * bilan belgilangan
+            Elektron poçta manzilingiz çop etilmaydi. Majburiy maydonlar * bilan belgilangan
           </p>
 
           <form onSubmit={handleCommentSubmit} className="space-y-4">
@@ -237,7 +237,7 @@ export const NewsDetailPage: React.FC = () => {
                   required
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="E-pochta manzili"
+                  placeholder="E-poçta manzili"
                   className="w-full px-4 py-2.5 rounded-xl border border-gray-200 focus:border-[#fb2056] focus:ring-1 focus:ring-[#fb2056] outline-none text-sm transition-colors bg-white"
                 />
               </div>
@@ -252,7 +252,7 @@ export const NewsDetailPage: React.FC = () => {
                 className="rounded border-gray-300 text-[#fb2056] focus:ring-[#fb2056] w-4 h-4 accent-[#fb2056]"
               />
               <label htmlFor="saveInfo" className="text-xs sm:text-sm text-gray-600 cursor-pointer">
-                Keyingi safar fikr bildirish uchun ismim va elektron pochtamni saqlab qol
+                Keyingi safar fikr bildiriş uçun ismim va elektron poçtamni saqlab qol
               </label>
             </div>
 

@@ -41,7 +41,7 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
         <button
           onClick={scrollToTop}
           className="fixed bottom-6 right-6 z-40 bg-[#fb2056] text-white p-3 rounded-full shadow-lg hover:bg-[#e01648] transition-all transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-[#fb2056] focus:ring-offset-2"
-          aria-label="Sahifa boshiga qaytish"
+          aria-label="Sahifa boşiga qaytiş"
         >
           <ArrowUp className="w-5 h-5" />
         </button>

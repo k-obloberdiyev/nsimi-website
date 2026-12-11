@@ -17,12 +17,12 @@ export const HeroSection: React.FC = () => {
       <div className="relative site-container py-[120px] sm:py-[170px] md:py-[210px] lg:py-[250px] flex flex-col items-center justify-center text-center">
         {/* Subtitle / Tagline */}
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-white font-semibold text-sm sm:text-base md:text-lg mb-4 tracking-wide shadow-md animate-in fade-in slide-in-from-bottom-3 duration-500">
-          <span>Ta'lim barcha muammolar yechimidir</span>
+          <span>Taʼlim barça muammolar yeçimidir</span>
         </div>
 
         {/* Main H1 Title */}
         <h1 className="text-white font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl tracking-tight leading-[1.2] max-w-4xl mb-8 sm:mb-10 drop-shadow-[0_4px_16px_rgba(0,0,0,0.6)] animate-in fade-in slide-in-from-bottom-4 duration-700">
-          Navoiy shahar 1-son ixtisoslashtirilgan maktab-internati
+          Navoiy şahar 1-son ixtisoslaştirilgan maktab-internati
         </h1>
 
         {/* CTA Button */}

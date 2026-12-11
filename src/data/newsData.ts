@@ -12,11 +12,11 @@ export const newsArticles: NewsItem[] = [
   {
     "id": 629,
     "slug": "bizning-shunday-oquvchilarimiz-bor",
-    "title": "Bizning shunday o'quvchilarimiz bor",
+    "title": "Bizning şunday öquvçilarimiz bor",
     "date": "November 29, 2022",
-    "excerpt": "Navoiy shahar 1-son ixtisoslashtirilgan maktab-internatining 4 nafar oʻquvchisi Xalqaro fan olimpiadalari saralash bosqichidan muvaffaqiyatli oʻtib, keyingi bosqichga yoʻllanmani q...",
+    "excerpt": "Navoiy şahar 1-son ixtisoslaştirilgan maktab-internatining 4 nafar öquvçisi Xalqaro fan olimpiadalari saralaş bosqiçidan muvaffaqiyatli ötib, keyingi bosqiçga yöllanmani q...",
     "paragraphs": [
-      "Navoiy shahar 1-son ixtisoslashtirilgan maktab-internatining 4 nafar oʻquvchisi Xalqaro fan olimpiadalari saralash bosqichidan muvaffaqiyatli oʻtib, keyingi bosqichga yoʻllanmani qoʻlga kiritishdi. Oʻquvchilarimizga keyingi bosqichlarda omad tilab qolamiz."
+      "Navoiy şahar 1-son ixtisoslaştirilgan maktab-internatining 4 nafar öquvçisi Xalqaro fan olimpiadalari saralaş bosqiçidan muvaffaqiyatli ötib, keyingi bosqiçga yöllanmani qölga kiritişdi. Öquvçilarimizga keyingi bosqiçlarda omad tilab qolamiz."
     ],
     "images": [
       "/images/photo_2022-11-08_15-05-21-1.jpg"
@@ -25,11 +25,11 @@ export const newsArticles: NewsItem[] = [
   {
     "id": 624,
     "slug": "qoshaloq-bayram",
-    "title": "Qo'shaloq bayram",
+    "title": "Qöşaloq bayram",
     "date": "November 8, 2022",
-    "excerpt": "2022-yil 6-noyabr kuni Toshkent shahridagi Inha universitetida Janubiy Koreya Respublikasining INHA universiteti bilan hamkorlikda matematika va fizika fanlari boʻyicha oʻtkazilgan...",
+    "excerpt": "2022-yil 6-noyabr kuni Toşkent şahridagi Inha universitetida Janubiy Koreya Respublikasining INHA universiteti bilan hamkorlikda matematika va fizika fanlari böyiça ötkazilgan...",
     "paragraphs": [
-      "2022-yil 6-noyabr kuni Toshkent shahridagi Inha universitetida Janubiy Koreya Respublikasining INHA universiteti bilan hamkorlikda matematika va fizika fanlari boʻyicha oʻtkazilgan olimpiadada Navoiy shahar 1-son ixtisoslashtirilgan maktab-internatining 2 nafar 11-sinf oʻquvchisi &#8211; Xolmirzayev Temur va Ikromova Shaxnoza gʻoliblikni qoʻlga kiritib INHA Universitetining taʼlim granti sohibiga aylanishdi."
+      "2022-yil 6-noyabr kuni Toşkent şahridagi Inha universitetida Janubiy Koreya Respublikasining INHA universiteti bilan hamkorlikda matematika va fizika fanlari böyiça ötkazilgan olimpiadada Navoiy şahar 1-son ixtisoslaştirilgan maktab-internatining 2 nafar 11-sinf öquvçisi &#8211; Xolmirzayev Temur va Ikromova Şaxnoza ğoliblikni qölga kiritib INHA Universitetining taʼlim granti sohibiga aylanişdi."
     ],
     "images": [
       "/images/photo_2022-11-08_15-05-21-2.jpg",
@@ -39,11 +39,11 @@ export const newsArticles: NewsItem[] = [
   {
     "id": 610,
     "slug": "bizda-shunday-oquvchilar-bor",
-    "title": "Bizda shunday o'quvchilar bor",
+    "title": "Bizda şunday öquvçilar bor",
     "date": "November 5, 2022",
-    "excerpt": "Ushbu o'quvchilarimizning ustozlari va ota-onalariga Navoiy viloyati hududiy bo'limi o'z minnatdorchiligini bildiramiz va o'quvchilarimizga esa keyingi bosqichlarda omad tilab qola...",
+    "excerpt": "Uşbu öquvçilarimizning ustozlari va ota-onalariga Navoiy viloyati hududiy bölimi öz minnatdorçiligini bildiramiz va öquvçilarimizga esa keyingi bosqiçlarda omad tilab qola...",
     "paragraphs": [
-      "Ushbu o'quvchilarimizning ustozlari va ota-onalariga Navoiy viloyati hududiy bo'limi o'z minnatdorchiligini bildiramiz va o'quvchilarimizga esa keyingi bosqichlarda omad tilab qolamiz."
+      "Uşbu öquvçilarimizning ustozlari va ota-onalariga Navoiy viloyati hududiy bölimi öz minnatdorçiligini bildiramiz va öquvçilarimizga esa keyingi bosqiçlarda omad tilab qolamiz."
     ],
     "images": [
       "/images/photo_2023-01-08_22-31-34.jpg",
@@ -63,9 +63,9 @@ export const newsArticles: NewsItem[] = [
     "slug": "viloyat-olimpiadasi",
     "title": "Viloyat olimpiadasi",
     "date": "November 4, 2022",
-    "excerpt": "Prezident ta'lim muassasalari agentligi tizimidagi Navoiy shahar 1-son ixtisoslashtirilgan maktab-internatining 6 nafar 9-sinf o'quvchilari Respublika fan olimpiadasining III bosqi...",
+    "excerpt": "Prezident taʼlim muassasalari agentligi tizimidagi Navoiy şahar 1-son ixtisoslaştirilgan maktab-internatining 6 nafar 9-sinf öquvçilari Respublika fan olimpiadasining III bosqi...",
     "paragraphs": [
-      "Prezident ta'lim muassasalari agentligi tizimidagi Navoiy shahar 1-son ixtisoslashtirilgan maktab-internatining 6 nafar 9-sinf o'quvchilari Respublika fan olimpiadasining III bosqichi (viloyat) da g'oliblikni qo'lga kiritishdi. Ushbu o'quvchilarimizning ustozlari va ota-onalariga o'z minnatdorchiligimizni bildiramiz. O'quvchilarimizga esa keyingi bosqichlarda omad tilab qolamiz."
+      "Prezident taʼlim muassasalari agentligi tizimidagi Navoiy şahar 1-son ixtisoslaştirilgan maktab-internatining 6 nafar 9-sinf öquvçilari Respublika fan olimpiadasining III bosqiçi (viloyat) da ğoliblikni qölga kiritişdi. Uşbu öquvçilarimizning ustozlari va ota-onalariga öz minnatdorçiligimizni bildiramiz. Öquvçilarimizga esa keyingi bosqiçlarda omad tilab qolamiz."
     ],
     "images": [
       "/images/2.jpg"
@@ -76,9 +76,9 @@ export const newsArticles: NewsItem[] = [
     "slug": "respublika-olimpiadasi",
     "title": "Respublika olimpiadasi",
     "date": "June 11, 2022",
-    "excerpt": "Bugun bo'lib o'tgan biologiya fanidan Respublika fan olimpiadasida bizning Navoiy shahar 1-son ixtisoslashtirilgan maktab-internati o‘quv markazimiz o'qituvchisi Parmanov Husniddin domlo shogirdlari Izzatullayev Javohi...",
+    "excerpt": "Bugun bölib ötgan biologiya fanidan Respublika fan olimpiadasida bizning Navoiy şahar 1-son ixtisoslaştirilgan maktab-internati öquv markazimiz öqituvçisi Parmanov Husniddin domlo şogirdlari Izzatullayev Javohi...",
     "paragraphs": [
-      "Bugun bo'lib o'tgan biologiya fanidan Respublika fan olimpiadasida bizning Navoiy shahar 1-son ixtisoslashtirilgan maktab-internati o‘quv markazimiz o'qituvchisi Parmanov Husniddin domlo shogirdlari Izzatullayev Javohir faxrli &#x1f947;-o‘rinni qo'lga kiritdi &#x1f973;&#x1f973;&#x1f973;&#x1f44f;&#x1f44f;&#x1f44f; . Javohir tabriklaymiz yutuqlaringiz bundanda bardavom bo‘lsin !!!&#x1f490;&#x1f490; Parmanov Husniddin domlo sizni ham qutlaymiz &#x1f973; Shogirdlar yetishtirishda aslo charchamang!!!"
+      "Bugun bölib ötgan biologiya fanidan Respublika fan olimpiadasida bizning Navoiy şahar 1-son ixtisoslaştirilgan maktab-internati öquv markazimiz öqituvçisi Parmanov Husniddin domlo şogirdlari Izzatullayev Javohir faxrli &#x1f947;-örinni qölga kiritdi &#x1f973;&#x1f973;&#x1f973;&#x1f44f;&#x1f44f;&#x1f44f; . Javohir tabriklaymiz yutuqlaringiz bundanda bardavom bölsin !!!&#x1f490;&#x1f490; Parmanov Husniddin domlo sizni ham qutlaymiz &#x1f973; Şogirdlar yetiştirişda aslo çarçamang!!!"
     ],
     "images": [
       "/images/photo_2022-10-04_18-27-57-768x1024.jpg",
@@ -88,14 +88,14 @@ export const newsArticles: NewsItem[] = [
   {
     "id": 591,
     "slug": "al-xorazmiy-nomidagi-fan-olimpiadasining-g%ca%bboliblari",
-    "title": "Al-Xorazmiy nomidagi fan olimpiadasining  gʻoliblari",
+    "title": "Al-Xorazmiy nomidagi fan olimpiadasining  ğoliblari",
     "date": "May 30, 2022",
-    "excerpt": "Al-Xorazmiy nomidagi fan olimpiadasining respublika bosqichi gʻoliblari taqdirlandi Xalq taʼlimi vazirligi tomonidan iqtidorli oʻquvchilarni qoʻllab-quvvatlash maqsadida 7-8-sinf o...",
+    "excerpt": "Al-Xorazmiy nomidagi fan olimpiadasining respublika bosqiçi ğoliblari taqdirlandi Xalq taʼlimi vazirligi tomonidan iqtidorli öquvçilarni qöllab-quvvatlaş maqsadida 7-8-sinf o...",
     "paragraphs": [
-      "Al-Xorazmiy nomidagi fan olimpiadasining respublika bosqichi gʻoliblari taqdirlandi",
-      "Xalq taʼlimi vazirligi tomonidan iqtidorli oʻquvchilarni qoʻllab-quvvatlash maqsadida 7-8-sinf oʻquvchilari oʻrtasida matematika, fizika, kimyo va biologiya fanlaridan tashkil etilgan Al-Xorazmiy nomidagi fan olimpiadasining taqdirlash marosimi boʻlib oʻtdi.",
-      "Olimpiada ishtirokchilarining bilimi test va yozma ish topshiriqlari boʻyicha baholandi. Barcha natijalar umumlashtirilib, har bir fan kesimida gʻolib oʻquvchilar aniqlandi.",
-      "Navoiy shahar 1-son ixtisoslashtirilgan maktab-internati 8-&#8220;D&#8221; sinf oʻquvchisi Umidjonov Jahongir kimyo fanidan &#x1f949;3- oʻrinni qoʻlga kiritdi."
+      "Al-Xorazmiy nomidagi fan olimpiadasining respublika bosqiçi ğoliblari taqdirlandi",
+      "Xalq taʼlimi vazirligi tomonidan iqtidorli öquvçilarni qöllab-quvvatlaş maqsadida 7-8-sinf öquvçilari örtasida matematika, fizika, kimyo va biologiya fanlaridan taşkil etilgan Al-Xorazmiy nomidagi fan olimpiadasining taqdirlaş marosimi bölib ötdi.",
+      "Olimpiada iştirokçilarining bilimi test va yozma iş topşiriqlari böyiça baholandi. Barça natijalar umumlaştirilib, har bir fan kesimida ğolib öquvçilar aniqlandi.",
+      "Navoiy şahar 1-son ixtisoslaştirilgan maktab-internati 8-&#8220;D&#8221; sinf öquvçisi Umidjonov Jahongir kimyo fanidan &#x1f949;3- örinni qölga kiritdi."
     ],
     "images": [
       "/images/photo_2022-10-04_18-24-42-1024x768.jpg",
@@ -123,15 +123,15 @@ export const newsArticles: NewsItem[] = [
   {
     "id": 577,
     "slug": "sen-ham-ko%ca%bbklarga-parvoz-qil",
-    "title": "SEN HAM KOʻKLARGA PARVOZ QIL",
+    "title": "SEN HAM KÖKLARGA PARVOZ QIL",
     "date": "September 3, 2022",
-    "excerpt": "Buyilgi Prezident maktabini kirgan Saxadov ustozimiz va ular bilan birga ishlagan ustozlarimizning o'quvchilari super natijasi&#x1f447; &#x2705;1-o'rin Saydullayev Abdulhamid&#x270...",
+    "excerpt": "Buyilgi Prezident maktabini kirgan Saxadov ustozimiz va ular bilan birga işlagan ustozlarimizning öquvçilari super natijasi&#x1f447; &#x2705;1-örin Saydullayev Abdulhamid&#x270...",
     "paragraphs": [
-      "Buyilgi Prezident maktabini kirgan Saxadov ustozimiz va ular bilan birga ishlagan ustozlarimizning o'quvchilari super natijasi&#x1f447;",
-      "&#x2705;1-o'rin Saydullayev Abdulhamid&#x2705;4. Yuldashev Temur&#x2705;6 Muradullayev Jasurbek&#x2705;11.Qulmamatov Dostonbek&#x2705;13.Ubaydullayev Temurbek&#x2705;20.Yakubjonov Bunyodbek&#x2705;22. TOJIYEV MUHAMMADJON&#x2705;23. ISMOILOVA OQILA",
+      "Buyilgi Prezident maktabini kirgan Saxadov ustozimiz va ular bilan birga işlagan ustozlarimizning öquvçilari super natijasi&#x1f447;",
+      "&#x2705;1-örin Saydullayev Abdulhamid&#x2705;4. Yuldaşev Temur&#x2705;6 Muradullayev Jasurbek&#x2705;11.Qulmamatov Dostonbek&#x2705;13.Ubaydullayev Temurbek&#x2705;20.Yakubjonov Bunyodbek&#x2705;22. TOJIYEV MUHAMMADJON&#x2705;23. ISMOILOVA OQILA",
       "Bu yilgi natijalarimiz &#x1f447;",
-      "&#x2705;Navoiy shahar 1-son ixtisoslashtirilgan maktab-internatiga 20 ta (+10)&#x2705;Nurota Tomdi Qizltepaga Ixtisoslashgan maktablariga 80 dan ortiq&#x2705;Abiturentlarimiz 50 ga yaqin",
-      "&#x1f4a5;Natijalarimiz ko'rish uchun&#x1f447;https://t.me/alif_oquvmarkazi"
+      "&#x2705;Navoiy şahar 1-son ixtisoslaştirilgan maktab-internatiga 20 ta (+10)&#x2705;Nurota Tomdi Qizltepaga Ixtisoslaşgan maktablariga 80 dan ortiq&#x2705;Abiturentlarimiz 50 ga yaqin",
+      "&#x1f4a5;Natijalarimiz köriş uçun&#x1f447;https://t.me/alif_oquvmarkazi"
     ],
     "images": [
       "/images/photo_2022-09-08_21-34-20-1024x472.jpg"
@@ -140,11 +140,11 @@ export const newsArticles: NewsItem[] = [
   {
     "id": 575,
     "slug": "bitiruvchilarimiz-100-natija-korsatishdi",
-    "title": "BITIRUVCHILARIMIZ 100% NATIJA KO'RSATISHDI",
+    "title": "BITIRUVÇILARIMIZ 100% NATIJA KÖRSATIŞDI",
     "date": "August 28, 2022",
-    "excerpt": "Qadrli jamoa!!! Barchangizga bugungi yutuqlar muborak boʻlsin. Bitiruvchilarimizning 88% GRANT, 12% KONTRAKT asosida talabalikka qabul qilindi. Albatta bu yutuqlarda Toʻxtasin, Ras...",
+    "excerpt": "Qadrli jamoa!!! Barçangizga bugungi yutuqlar muborak bölsin. Bitiruvçilarimizning 88% GRANT, 12% KONTRAKT asosida talabalikka qabul qilindi. Albatta bu yutuqlarda Töxtasin, Ras...",
     "paragraphs": [
-      "Qadrli jamoa!!! Barchangizga bugungi yutuqlar muborak boʻlsin. Bitiruvchilarimizning 88% GRANT, 12% KONTRAKT asosida talabalikka qabul qilindi. Albatta bu yutuqlarda Toʻxtasin, Rasul, Adib, Dilafruz, Nigora xamda Xusan ustozlar, qolaversa butun bir jamoaning mexnati katta, barchangizga katta raxmat. Yana bir bor muvaffaqiyatlar muborak boʻlsin, xammaga OMAD!"
+      "Qadrli jamoa!!! Barçangizga bugungi yutuqlar muborak bölsin. Bitiruvçilarimizning 88% GRANT, 12% KONTRAKT asosida talabalikka qabul qilindi. Albatta bu yutuqlarda Töxtasin, Rasul, Adib, Dilafruz, Nigora xamda Xusan ustozlar, qolaversa butun bir jamoaning mexnati katta, barçangizga katta raxmat. Yana bir bor muvaffaqiyatlar muborak bölsin, xammaga OMAD!"
     ],
     "images": [
       "/images/photo_2022-10-04_17-28-27-1024x576.jpg"
