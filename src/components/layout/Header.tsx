@@ -26,11 +26,11 @@ export const Header: React.FC = () => {
           <Link
             to="/"
             className="flex items-center gap-3 group focus:outline-none"
-            aria-label="Navoiy shahar 1-son ixtisoslashtirilgan maktab-internati"
+            aria-label="Navoiy şahar 1-son ixtisoslaştirilgan maktab-internati"
           >
             <img
               src="/images/logo.png"
-              alt="Navoiy shahar 1-son ixtisoslashtirilgan maktab-internati"
+              alt="Navoiy şahar 1-son ixtisoslaştirilgan maktab-internati"
               className="w-[55px] h-[55px] md:w-[68px] md:h-[68px] object-contain rounded-md transition-transform group-hover:scale-105"
             />
           </Link>
@@ -65,7 +65,7 @@ export const Header: React.FC = () => {
             type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="p-2.5 rounded-lg text-[#222222] hover:text-[#fb2056] hover:bg-gray-100 transition-colors focus:outline-none"
-            aria-label={mobileMenuOpen ? 'Menyuni yopish' : 'Menyuni ochish'}
+            aria-label={mobileMenuOpen ? 'Menyuni yopiş' : 'Menyuni oçiş'}
           >
             {mobileMenuOpen ? <X className="w-7 h-7" /> : <Menu className="w-7 h-7" />}
           </button>

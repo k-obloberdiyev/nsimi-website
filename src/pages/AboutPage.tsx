@@ -8,7 +8,7 @@ export const AboutPage: React.FC = () => {
   const [modalImage, setModalImage] = useState<string | null>(null);
 
   useEffect(() => {
-    document.title = 'Biz haqimizda – Navoiy shahar 1-son ixtisoslashtirilgan maktab-internati';
+    document.title = 'Biz haqimizda – Navoiy şahar 1-son ixtisoslaştirilgan maktab-internati';
     window.scrollTo(0, 0);
   }, []);
 
@@ -60,7 +60,7 @@ export const AboutPage: React.FC = () => {
                 />
                 <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                   <span className="bg-white/90 text-[#222222] text-xs font-semibold px-3 py-1 rounded-full shadow">
-                    Kattalashtirish
+                    Kattalaştiriş
                   </span>
                 </div>
               </div>
@@ -122,7 +122,7 @@ export const AboutPage: React.FC = () => {
       <ImageModal
         isOpen={!!modalImage}
         src={modalImage || ''}
-        alt="Navoiy shahar 1-son ixtisoslashtirilgan maktab-internati"
+        alt="Navoiy şahar 1-son ixtisoslaştirilgan maktab-internati"
         onClose={() => setModalImage(null)}
       />
     </div>

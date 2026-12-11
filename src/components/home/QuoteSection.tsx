@@ -9,11 +9,11 @@ export const QuoteSection: React.FC = () => {
           <div className="md:col-span-8 flex flex-col justify-center text-center md:text-left">
             <blockquote className="border-l-0 md:border-l-4 md:border-[#fb2056] md:pl-6">
               <h2 className="text-[#0a0001] font-bold text-2xl sm:text-3xl md:text-[30px] lg:text-[32px] leading-snug sm:leading-snug md:leading-snug">
-                "Yoshlarga munosib ta'lim berish, ularning ilm-fanga bo'lgan intilishlarini
-                ro'yobga chiqarish - muhim va zarurdir"
+                "Yoşlarga munosib taʼlim beriş, ularning ilm-fanga bölgan intilişlarini
+                röyobga çiqariş - muhim va zarurdir"
               </h2>
               <p className="text-gray-700 font-medium text-lg sm:text-xl mt-4 italic">
-                – Shavkat Mirziyoyev
+                – Şavkat Mirziyoyev
               </p>
             </blockquote>
           </div>
@@ -23,7 +23,7 @@ export const QuoteSection: React.FC = () => {
             <div className="relative group overflow-hidden rounded-2xl shadow-md border border-gray-100 max-w-[280px] sm:max-w-[320px] md:max-w-full">
               <img
                 src="/images/images.jpg"
-                alt="Shavkat Mirziyoyev"
+                alt="Şavkat Mirziyoyev"
                 className="w-full h-auto object-cover transform transition-transform duration-500 group-hover:scale-105"
                 loading="lazy"
               />

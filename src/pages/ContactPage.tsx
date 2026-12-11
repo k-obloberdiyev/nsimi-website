@@ -14,7 +14,7 @@ export const ContactPage: React.FC = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   useEffect(() => {
-    document.title = 'Aloqa – Navoiy shahar 1-son ixtisoslashtirilgan maktab-internati';
+    document.title = 'Aloqa – Navoiy şahar 1-son ixtisoslaştirilgan maktab-internati';
     window.scrollTo(0, 0);
   }, []);
 
@@ -24,7 +24,7 @@ export const ContactPage: React.FC = () => {
       setToast({
         id: Date.now().toString(),
         type: 'error',
-        message: 'Iltimos, barcha maydonlarni to\'ldiring.',
+        message: 'Iltimos, barça maydonlarni töldiring.',
       });
       return;
     }
@@ -38,7 +38,7 @@ export const ContactPage: React.FC = () => {
       setToast({
         id: Date.now().toString(),
         type: 'success',
-        message: 'Xabaringiz muvaffaqiyatli yuborildi! Tez orada siz bilan bog\'lanamiz.',
+        message: 'Xabaringiz muvaffaqiyatli yuborildi! Tez orada siz bilan boğlanamiz.',
       });
     }, 600);
   };
@@ -57,7 +57,7 @@ export const ContactPage: React.FC = () => {
 
         <div className="relative site-container py-24 sm:py-28 md:py-36 text-center">
           <h1 className="text-white font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl tracking-tight">
-            Biz bilan bog'lanish
+            Biz bilan boğlaniş
           </h1>
         </div>
       </section>
@@ -125,7 +125,7 @@ export const ContactPage: React.FC = () => {
                     variant="primary"
                     className="w-full sm:w-auto"
                   >
-                    {isSubmitting ? 'Yuborilmoqda...' : "Habarni jo'natish"}
+                    {isSubmitting ? 'Yuborilmoqda...' : "Habarni jönatiş"}
                   </Button>
                 </div>
               </form>
@@ -159,7 +159,7 @@ export const ContactPage: React.FC = () => {
                       <Mail className="w-5 h-5" />
                     </div>
                     <div>
-                      <h3 className="text-base font-bold text-[#0a0001] mb-1">E-pochta</h3>
+                      <h3 className="text-base font-bold text-[#0a0001] mb-1">E-poçta</h3>
                       <a
                         href={`mailto:${siteContactInfo.email}`}
                         className="text-[#fb2056] hover:underline text-base font-medium"
@@ -208,7 +208,7 @@ export const ContactPage: React.FC = () => {
               {/* Interactive map snippet */}
               <div className="mt-8 rounded-2xl overflow-hidden border border-gray-200 shadow-sm aspect-[16/9] bg-gray-100">
                 <iframe
-                  title="Navoiy shahar 1-son ixtisoslashtirilgan maktab-internati joylashuvi"
+                  title="Navoiy şahar 1-son ixtisoslaştirilgan maktab-internati joylaşuvi"
                   src="https://maps.google.com/maps?q=51-uy%20Navoiy%20ko'chasi%20Navoiy%20shahri&t=&z=15&ie=UTF8&iwloc=&output=embed"
                   width="100%"
                   height="100%"
